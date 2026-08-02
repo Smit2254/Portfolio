@@ -23,7 +23,7 @@ export const PROJECTS: Project[] = [
     longDescription:
       'Earth-Treasure Crystal Export Website is an end-to-end B2B trade portal designed to handle high-volume international inquiry flows. It simplifies multi-category product browsing, offers instant WhatsApp direct inquiry integration with pre-filled item parameters, and delivers liquid-smooth responsive layouts across desktop, tablet, and mobile browsers.',
     tags: ['React.js', 'Tailwind CSS', 'JavaScript', 'REST API', 'WhatsApp API', 'Responsive UI'],
-    image: '/src/assets/Earth-Treasure.png',
+    image: '/images/Earth-Treasure.png',
     github: 'https://github.com/Smit2254/Earth-Treasure',
     demo: 'https://earth-treasure.vercel.app/',
     role: 'Lead Frontend Developer',
@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
     longDescription:
       'CaseCobra transforms phone case customization into a seamless, interactive studio experience. Powered by Next.js server actions, Prisma ORM, and UploadThing file uploads, users can select phone models (iPhone, Samsung Galaxy, Pixel), drag and crop artwork, preview realistic gloss/matte textures in real-time, and securely checkout.',
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Prisma ORM', 'UploadThing', 'Server Actions'],
-    image: '/src/assets/Case-Cobra.png',
+    image: '/images/Case-Cobra.png',
     github: 'https://github.com/Smit2254/casecobra',
     demo: 'https://casecobra-demo.vercel.app/',
     role: 'Full Stack Developer',
@@ -87,7 +87,7 @@ export const PROJECTS: Project[] = [
     longDescription:
       'Netflix-GPT fuses a sleek Netflix-inspired user experience with OpenAI GPT conversational movie discovery. Users can ask natural queries like "Show me sci-fi movies like Interstellar with mind-bending time loops", and the system parses intent using GPT, queries TMDB API in parallel, and presents structured interactive movie cards with video trailers.',
     tags: ['React.js', 'Node.js', 'OpenAI API', 'Firebase Auth', 'Redux Toolkit', 'TMDB API'],
-    image: '/src/assets/Netflix-GPT.png',
+    image: '/images/Netflix-GPT.png',
     github: 'https://github.com/Smit2254/Netflix_GPT',
     demo: 'https://netflix-gpt-one-swart.vercel.app/',
     role: 'Frontend & AI Integration Developer',
@@ -119,9 +119,9 @@ export const PROJECTS: Project[] = [
     longDescription:
       'DevPulse represents the pinnacle of modern frontend craft—a living workspace portfolio featuring a custom animated developer avatar, interactive 3D tilt cards, command palette CLI, live server-side Gemini AI portfolio assistant, and liquid-smooth motion design inspired by Apple, Linear, and Vercel.',
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Express', 'Gemini AI', 'Motion / Framer'],
-    image: '/src/assets/portfolio.png',
+    image: '/images/Portfolio.png',
     github: 'https://github.com/Smit2254/Portfolio',
-    demo: 'https://devpulse.example.com',
+    demo: 'https://portfolio-nine-chi-cjko6ga6sq.vercel.app/',
     role: 'Creator & Lead Engineer',
     dates: 'Aug 2026',
     category: 'AI Integrated',

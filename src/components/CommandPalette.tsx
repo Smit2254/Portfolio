@@ -147,7 +147,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
               autoFocus
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder='Search sections, launch AI, change themes...'
+              placeholder='Search sections, change themes...'
               className='flex-1 bg-transparent border-none text-slate-100 font-mono text-xs focus:outline-none placeholder:text-slate-500'
             />
             <button
